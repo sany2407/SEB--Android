@@ -1,0 +1,8 @@
+{
+  "name": "EB Split",
+  "description": "Shared EB bill & sub-meter management app for multi-household electricity splitting and consumption tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
